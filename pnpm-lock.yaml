@@ -213,7 +213,7 @@ importers:
         specifier: ^3.6.1
         version: 3.6.1(typescript@6.0.3)
       unocss:
-        specifier: ^66.13.1
+        specifier: ^66.14.0
         version: 66.14.0(@oxc-project/types@0.153.0)(cac@7.1.1)(rollup@4.53.2)(srvx@1.0.8)(vite@7.2.2(@types/node@26.6.11)(jiti@2.6.1)(yaml@2.8.1))
       vitest:
         specifier: ^5.1.2
